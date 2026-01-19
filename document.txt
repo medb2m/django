@@ -1,0 +1,47 @@
+Virtual mailbox configuration complete
+Configuration summary
+Postfix:
+Virtual mailbox domains: mohamedbenmohamed.cloud
+Virtual mailbox base: /var/mail/vhosts
+Virtual transport: LMTP via Dovecot
+Mail name: mohamedbenmohamed.cloud
+Dovecot:
+Mail location: maildir:/var/mail/vhosts/%d/%n
+Authentication: passwd-file (/etc/dovecot/users)
+IMAP/POP3: enabled and listening
+LMTP: configured for Postfix delivery
+Services:
+Postfix: Active
+Dovecot: Active
+Ports listening: 25 (SMTP), 143 (IMAP), 110 (POP3), 993 (IMAPS), 995 (POP3S)
+Directory structure:
+/var/mail/vhosts/mohamedbenmohamed.cloud/ - Ready for user mailboxes
+/etc/dovecot/users - Ready for user passwords
+
+
+
+
+
+
+
+
+
+Email Configuration for med
+
+SAR Email: med@mohamedbenmohamed.cloud
+Server IP: 72.61.145.239
+
+IMAP Configuration:
+  Server: 72.61.145.239
+  Port: 993
+  Security: SSL/TLS
+
+POP3 Configuration:
+  Server: 72.61.145.239
+  Port: 995
+  Security: SSL/TLS
+
+SMTP Configuration:
+  Server: smtp.hostinger.com
+  Port: 465
+  Security: STARTTLS
